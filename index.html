@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jogo da Memória Musical</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @keyframes fall-1 {
+            0% { transform: translate(0, -100px) rotate(0deg); opacity: 1; }
+            100% { transform: translate(100px, 100vh) rotate(360deg); opacity: 0; }
+        }
+        @keyframes fall-2 {
+            0% { transform: translate(0, -100px) rotate(0deg); opacity: 1; }
+            100% { transform: translate(-150px, 100vh) rotate(-540deg); opacity: 0; }
+        }
+        @keyframes fall-3 {
+            0% { transform: translate(0, -100px) rotate(0deg); opacity: 1; }
+            100% { transform: translate(50px, 100vh) rotate(720deg); opacity: 0; }
+        }
+        .confetti {
+            position: absolute;
+            opacity: 0;
+        }
+
+        @keyframes glow-text {
+            0%, 100% { text-shadow: 0 0 5px #a855f7, 0 0 10px #a855f7; }
+            50% { text-shadow: 0 0 10px #c4b5fd, 0 0 20px #c4b5fd, 0 0 30px #a855f7; }
+        }
+
+        @keyframes glow-button {
+            0%, 100% { box-shadow: 0 0 5px #a855f7, 0 0 10px #a855f7; }
+            50% { box-shadow: 0 0 10px #c4b5fd, 0 0 20px #c4b5fd, 0 0 30px #a855f7; }
+        }
+        
+        .glow-text {
+            animation: glow-text 2.5s ease-in-out infinite;
+        }
+
+        .glow-button {
+            animation: glow-button 2.5s ease-in-out infinite;
+        }
+        
+        @keyframes shake {
+            0%, 100% { transform: translateX(0); }
+            10%, 30%, 50%, 70%, 90% { transform: translateX(-5px); }
+            20%, 40%, 60%, 80% { transform: translateX(5px); }
+        }
+        .shake {
+            animation: shake 0.5s ease-in-out;
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+  }
+}
+</script>
+</head>
+<body class="bg-gray-900 text-white antialiased">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>

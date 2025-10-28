@@ -1,0 +1,5 @@
+{
+  "name": "Jogo da Memória Musical",
+  "description": "Um jogo da memória clássico com um tema musical. Combine pares de ícones musicais, como notas, instrumentos e símbolos, para testar sua memória e se divertir.",
+  "requestFramePermissions": []
+}
